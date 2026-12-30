@@ -21,8 +21,8 @@ A small, professional command-line tool that downloads audio from a YouTube URL 
 ## Installation
 
 ```bash
-git clone <your-repo-url>.git
-cd DownloadMusic
+git clone https://github.com/oussama-fa/download_music
+cd download_music
 python -m venv venv
 source venv/bin/activate
 pip install yt-dlp
@@ -39,13 +39,13 @@ python download_music.py
 Then enter a YouTube URL when prompted:
 
 ```
-Enter YouTube URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+Enter YouTube URL: https://www.youtube.com/watch?v=LXEKuttVRIo
 ```
 
 Output:
 
 ```
-Analyzing URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+Analyzing URL: https://www.youtube.com/watch?v=LXEKuttVRIo
 Title: ...
 Duration: 3:32
 Downloading and converting to MP3...
